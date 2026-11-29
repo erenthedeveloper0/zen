@@ -72,8 +72,8 @@
     "verify": "npm run typecheck && npm test && node scripts/smoke.ts && npm run openapi:check"
   },
   "devDependencies": {
-    "@types/node": "^22.20.4",
-    "parse5": "^8.0.1",
+    "@types/node": "^22.20.7",
+    "parse5": "^8.1.1",
     "typescript": "^5.9.2"
   }
 }
